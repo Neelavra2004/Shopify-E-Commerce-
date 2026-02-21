@@ -97,7 +97,7 @@ const Navbar = () => {
         {/* Logo */}
         <Link
           to="/"
-          className="text-4xl font-bold text-white tracking-wide hover:scale-105 transition-transform duration-300"
+          className="text-4xl font-bold text-black tracking-wide hover:scale-105 transition-transform duration-300"
         >
           Shopify
         </Link>
